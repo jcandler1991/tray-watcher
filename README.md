@@ -8,7 +8,6 @@ Also more modernized and outputs through prism allowing for more various screen 
 
 ## What is it?
 Tray Watcher reads status text exposed by windows notification-area icons for use with whatever screen reader you got running or use with sapi5.
-Application version: 0.5.0.
 
 To install, extract the TrayWatcher folder and run TrayWatcher.exe.  On first launch of the program, use the checkboxes to choose what tray items you would like to watch. Use the speech and verbosity tabs to choose how Tray Watcher should speak. You can either use control tab to navigate through tabs or the left and right arrow keys when you're focused on a tab to switch to their respective tabs. 
 After you choose at least one tray item to be watched, you're able to enter the full settings window with control shift S which will bring you to the tabs you have seen before but there are more tabs that are now unlocked.
