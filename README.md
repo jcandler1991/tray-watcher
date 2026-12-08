@@ -24,7 +24,7 @@ Tray Watcher checks the public release page at startup. If a newer stable versio
 application folder must be writable by the current Windows user. If download,
 verification, or replacement fails, the current version is kept.
 
-Settings are stored in %APPDATA%\TrayWatcher\settings.json.
+Settings are stored in %APPDATA%\TrayWatcher\settings.dat.
 Tray Watcher stays in the background while it watches.
 
 Debug information is written to TrayWatcher-debug.log beside TrayWatcher.exe.
