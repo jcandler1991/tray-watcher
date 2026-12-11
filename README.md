@@ -11,6 +11,7 @@ Tray Watcher reads status text exposed by windows notification-area icons for us
 
 To install, extract the TrayWatcher folder and run TrayWatcher.exe.  On first launch of the program, use the checkboxes to choose what tray items you would like to watch. Use the speech and verbosity tabs to choose how Tray Watcher should speak. You can either use control tab to navigate through tabs or the left and right arrow keys when you're focused on a tab to switch to their respective tabs. 
 After you choose at least one tray item to be watched, you're able to enter the full settings window with control shift S which will bring you to the tabs you have seen before but there are more tabs that are now unlocked.
+General. Has one checkbox that lets you show tray watchers icon in the system tray.
 Confirmations. For now an optional checkbox that will bring up a confirmation dialog box when exiting the program.
 Sound packs. Self explanatory but you can either create, install, edit and or export and compile a sound pack to distribute. I have plans down the pipeline to make this much more robust in the future.
 Updates. Does this really need to be explained? Fine. For now you can check updates or update Tray Watcher with it. I will be adding in an option to check for updates on startup later.
